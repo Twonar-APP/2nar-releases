@@ -1,0 +1,1 @@
+2NAR quraşdırma faylları
